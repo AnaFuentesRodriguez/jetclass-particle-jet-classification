@@ -134,7 +134,12 @@ The notebook reads the files, trains the model and reports the loss and standard
 
 ## License
 
-Released under the [MIT License](LICENSE). The JetClass dataset is governed by its own license and is not redistributed here.
+This repository uses two licenses, described in [LICENSE](LICENSE):
+
+- **Code** (`code/`): [MIT License](LICENSE).
+- **Written and visual content** (README files, presentation, report and figures): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
+
+The JetClass dataset is governed by its own license and is not redistributed here.
 
 ---
 
