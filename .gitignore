@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data files (third-party dataset, not redistributed)
+*.root
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
